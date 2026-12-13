@@ -1,19 +1,21 @@
-## Olá, me chamo André Bimbatti!👋
+## Olá, me chamo André Bimbatti! 👋
 
-Estudante de **Gestão de TI** na Fatec e desenvolvedor em formação pela **Alura**, estou em transição de carreira, do Design Gráfico para o desenvolvimento web.<BR>
-Apaixonado por criar interfaces responsivas e soluções backend, combino criatividade e tecnologia para desenvolver projetos funcionais e visualmente atraentes. <BR>
-Minhas principais ferramentas incluem **HTML5**, **CSS3**, **JavaScript**, **Python**, **Flask** e **MySQL**.<BR><BR>
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/andrebimbatti/) [<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">](https://www.instagram.com/andrebimbatti) [<img src="https://camo.githubusercontent.com/5b5aa0b2e5a7ab05368d8889bfaec7375837dd54b4bcec3f446e020af9924cf0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f476d61696c2d4541343333353f7374796c653d666f722d7468652d6261646765266c6f676f3d676d61696c266c6f676f436f6c6f723d7768697465">](mailto:andrebimbatti87@gmail.com)
+Trabalho com **suporte de TI e infraestrutura** e uso programação para automatizar o dia a dia da TI.
+Implantei do zero o **GLPI** como central de chamados e de inventário de ativos, e hoje desenvolvo um **sistema de gestão de TI integrado via API** às principais ferramentas da empresa.<BR>
+Estudo **Gestão da Tecnologia da Informação** na Fatec Tatuí e aqui guardo as ferramentas e os projetos que crio, de scripts de suporte a aplicativos completos.<BR><BR>
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/andrebimbatti/) [<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">](mailto:andrebimbatti87@gmail.com)
 
 ## Sobre Mim
-- 🎓 **Formação**: Designer Gráfico, com foco em desenvolvimento web pela Alura.
-- 💻 **Habilidades Técnicas**: HTML5, CSS3, JavaScript, Python, MySQL, Figma, Photoshop, Illustrator.
-- 🌟 **Interesses**: Desenvolvimento de interfaces responsivas, automação de processos, design de UX/UI e projetos open-source.
-- 🚀 **Em transição**: De designer gráfico para desenvolvedor full-stack, com ênfase em front-end e backend com Python.
+- 🖥️ **Suporte e infraestrutura**: Windows, Linux, redes, Microsoft 365, Active Directory e GLPI.
+- ⚙️ **Automação e integrações**: Python, PowerShell, APIs REST, Flask, MySQL e SQLite.
+- 🧩 **Aplicativos**: TypeScript, Node.js, Tauri/Rust, Docker e GitHub Actions.
+- 🔐 **Segurança**: gestão de acessos e atualizações; estudando para o Certificado Google Cloud Cybersecurity.
+- 🎓 **Formação**: Gestão da TI (Fatec Tatuí, em andamento), Design (ESAMC) e certificações Cisco Python Essentials 1 e 2.
+- 🎨 **Bagagem de design**: mais de 10 anos em design e UX, que hoje uso para criar ferramentas simples de usar.
 
 ## Projetos em Destaque
-- **[AluraBooks](https://github.com/andrebimbatti/Desenvolvimento-responsivo-da-AluraBooks-Mobile-First)**: Projeto de interface responsiva para uma livraria online, desenvolvido com HTML5, CSS3 e SwiperJS, focado em acessibilidade e design moderno.
-- **[CRUD_Jogoteca](https://github.com/andrebimbatti/CRUD_Jogoteca)**: Aplicação web em Flask para gerenciar um catálogo de jogos, com autenticação, operações CRUD e upload de imagens. Tecnologias: Python, Flask, MySQL, HTML, CSS, Bootstrap.
-- **[Logica_Programacao_Javascript](https://github.com/andrebimbatti/Logica_Programacao_Javascript)**: Exercícios e materiais do curso de Lógica de Programação com JavaScript na Alura, focando em algoritmos e interatividade web. Tecnologias: JavaScript, HTML e CSS. ⚡
-
-
+- **[Analisador de Discos](https://github.com/andrebimbatti/Analisador-de-Discos)**: app para Windows que mostra, de forma visual (sunburst e treemap), o que está ocupando espaço no disco e permite liberar espaço com segurança. Tecnologias: Tauri 2, Rust e TypeScript, com testes automatizados no GitHub Actions.
+- **[StreamFlix](https://github.com/andrebimbatti/StreamFlix)**: streaming local de cursos. Organiza as aulas de uma pasta do PC em módulos e lembra onde você parou, no computador, no celular ou na TV. Tecnologias: Node.js, JavaScript e Docker.
+- **[Coletor de Informações do Computador](https://github.com/andrebimbatti/Coletor_de_Informa-es_do_Computador_-Windows-)**: script que levanta hardware, sistema e identificação de um PC Windows e gera um relatório, útil para inventário e suporte. Tecnologias: PowerShell, BAT e Python (Tkinter).
+- **[Sistema de Controle de Estoque](https://github.com/andrebimbatti/Sistema-de-Controle-de-Estoque-Simples)**: controle de entrada e saída de mercadorias pelo terminal. Tecnologias: Python e SQLite.
+- **[CRUD_Jogoteca](https://github.com/andrebimbatti/CRUD_Jogoteca)**: aplicação web para gerenciar um catálogo de jogos, com login, CRUD e upload de imagens. Tecnologias: Python, Flask, MySQL e SQLAlchemy.
